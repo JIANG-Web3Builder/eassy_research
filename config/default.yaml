@@ -1,0 +1,17 @@
+symbols:
+  - QQQ
+  - TQQQ
+start_date: "2016-01-01"
+end_date: "2026-05-01"
+intraday_interval: "5m"
+opening_range_minutes: 5
+starting_capital: 25000.0
+risk_fraction: 0.01
+max_leverage: 4.0
+commission_per_share: 0.0005
+profit_target_r: 10.0
+session_timezone: America/New_York
+session_start: "09:30"
+session_end: "16:00"
+slippage_per_share: 0.0
+annualization_days: 252
